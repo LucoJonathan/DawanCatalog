@@ -1,4 +1,4 @@
-import { httpGet } from '../../core/http/httpClient';
+import { httpGet } from '../../../core/http/httpClient';
 
 export async function fetchTrainings() {
   const data = await httpGet('/');
