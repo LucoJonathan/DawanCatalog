@@ -1,0 +1,1 @@
+Architecture qui combine une architecture en couche et le feature-based
